@@ -4,6 +4,19 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-23
+
+### Fixed
+
+- Package metadata now requires Python 3.10+, matching the README and the
+  tested versions (0.1.0 on PyPI said 3.9+).
+- `annotations` no longer appears in the package namespace.
+
+### Added
+
+- PyPI, Python version, tests and license badges in the README.
+- Test that the public names match `__all__`.
+
 ## [0.1.0] - 2026-12-22
 
 ### Added

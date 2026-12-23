@@ -3,8 +3,6 @@
 KIPiA (Russian: КИПиА) means instrumentation and automation.
 """
 
-from __future__ import annotations
-
 from ._validate import SignalError
 from .namur import (
     NE43_FAILURE_HIGH_MIN,
@@ -33,7 +31,7 @@ from .scaling import (
     volts_to_value,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "MA_4_20",

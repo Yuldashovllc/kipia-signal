@@ -1,5 +1,10 @@
 # kipia-signal
 
+[![PyPI](https://img.shields.io/pypi/v/kipia-signal)](https://pypi.org/project/kipia-signal/)
+[![Python](https://img.shields.io/pypi/pyversions/kipia-signal)](https://pypi.org/project/kipia-signal/)
+[![tests](https://github.com/Yuldashovllc/kipia-signal/actions/workflows/tests.yml/badge.svg)](https://github.com/Yuldashovllc/kipia-signal/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Small, dependency-free Python helpers for analog process signals:
 4-20 mA and 0-10 V / 1-5 V scaling, square-root extraction for
 differential-pressure flow, and NAMUR NE 43 signal status.
@@ -9,7 +14,7 @@ in Uzbekistan and other CIS countries. The library is written by a working
 instrumentation and metrology engineer for everyday loop checks, scripts,
 data cleaning and teaching.
 
-- Python 3.9+
+- Python 3.10+
 - No dependencies
 - Fully typed (`py.typed`)
 - MIT license
