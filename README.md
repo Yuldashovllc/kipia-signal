@@ -9,7 +9,7 @@ in Uzbekistan and other CIS countries. The library is written by a working
 instrumentation and metrology engineer for everyday loop checks, scripts,
 data cleaning and teaching.
 
-- Python 3.10+
+- Python 3.9+
 - No dependencies
 - Fully typed (`py.typed`)
 - MIT license
