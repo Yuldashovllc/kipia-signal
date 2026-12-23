@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to this project are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and the project uses [Semantic Versioning](https://semver.org/).
+
+## [0.1.0] - 2026-12-22
+
+### Added
+
+- Linear conversion between 4-20 mA and engineering values
+  (`ma_to_value`, `value_to_ma`), percent of span (`ma_to_percent`,
+  `percent_to_ma`).
+- Square-root extraction for differential-pressure flow (`sqrt=True`) with an
+  optional low-flow cutoff (`cutoff_percent`).
+- 0-10 V and 1-5 V voltage helpers (`volts_to_value`, `value_to_volts`).
+- Generic `SignalRange` with `signal_to_value`, `value_to_signal`, `scale`.
+- NAMUR NE 43 signal status (`ne43_status`, `Ne43Status`, `is_failure`,
+  `is_measurement`, `is_under_range`, `is_over_range`).
+- `SignalError` (a `ValueError`) for invalid inputs and ranges.

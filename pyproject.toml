@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kipia-signal"
+version = "0.1.0"
+description = "4-20 mA, 0-10 V and NAMUR NE 43 signal helpers for process instrumentation (KIPiA)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ruslan Yuldashov" }]
+keywords = [
+    "4-20mA",
+    "instrumentation",
+    "namur",
+    "ne43",
+    "process-control",
+    "metrology",
+    "kipia",
+    "transmitter",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Manufacturing",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/Yuldashovllc/kipia-signal"
+Issues = "https://github.com/Yuldashovllc/kipia-signal/issues"
+Changelog = "https://github.com/Yuldashovllc/kipia-signal/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/", "tests/", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kipia_signal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
