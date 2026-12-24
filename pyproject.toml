@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kipia-signal"
-version = "0.1.1"
-description = "4-20 mA, 0-10 V and NAMUR NE 43 signal helpers for process instrumentation (KIPiA)"
+version = "0.2.0"
+description = "4-20 mA, 0-10 V, NAMUR NE 43 and Pt100 helpers for process instrumentation (KIPiA)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -20,6 +20,10 @@ keywords = [
     "metrology",
     "kipia",
     "transmitter",
+    "pt100",
+    "rtd",
+    "iec-60751",
+    "gost-6651",
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
